@@ -1,0 +1,59 @@
+.login {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-size: cover;
+    
+    .lgbg {
+        width: 926px;
+        height: 640px;
+
+        .part {
+            width: 364px;
+            height: 640px;
+            margin-left: auto;
+            background-color: white;
+            padding:110px 10px 0 10px;
+            .title{
+                margin-bottom: 50px;
+
+                .ant-form-item {
+                    .ant-input,
+                    .ant-input-affix-wrapper {
+                        &:hover,
+                        &:focus,
+                        &:focus-within {
+                            border-color: #7e1bff;
+                        }
+                    }
+                    .ant-input {
+                        &:-webkit-autofill {
+                            box-shadow: 0 0 0 1000px #f5f5f5 inset;
+                        }
+                    }
+                }
+                .logo{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+                h1{
+                    font-size: 25px;
+                    text-align: center;
+                    color: #027cc5;
+                    margin-top: 30px;
+                    margin-bottom: 20px;
+                }
+            }
+            .login-btn {
+                &.login-btn {
+                    background: linear-gradient(93.22deg, #37a8ff 2.66%, #7e1bff 90.57%);
+                    border: none;
+                    color: #fff;
+                }
+            }
+        }
+    }
+}
